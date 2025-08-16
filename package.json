@@ -1,0 +1,31 @@
+{
+  "name": "smartspec",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prisma:migrate": "prisma migrate dev --name init",
+    "prisma:generate": "prisma generate",
+    "seed": "node prisma/seed.js",
+    "import-csv": "node scripts/import-csv.js"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "prisma": "5.10.0",
+    "@prisma/client": "5.10.0",
+    "next-auth": "5.2.0",
+    "bcryptjs": "2.4.3",
+    "tailwindcss": "4.4.0",
+    "clsx": "1.2.1",
+    "csv-parse": "5.3.6",
+    "swr": "2.1.0",
+    "remark": "14.0.2",
+    "remark-html": "15.0.1",
+    "multer": "1.4.5-lts.1"
+  }
+}
+
